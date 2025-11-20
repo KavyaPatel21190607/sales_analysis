@@ -1,0 +1,101 @@
+OrderID,OrderDate,CustomerID,CustomerName,ProductID,ProductName,Category,Sub-Category,Region,Segment,Sales,Quantity,Discount,Profit
+ORD000000001,2019-02-06,C0030292,Rodriguez A.,P004588,Accessories Model 6155,Technology,Accessories,East,Home Office,253.23,1,0,42.56
+ORD000000002,2019-10-23,C0185389,Jones E.,P004046,Chairs Model 3253,Furniture,Chairs,West,Consumer,2570.97,3,0,363.02
+ORD000000003,2021-05-23,C0100647,Williams D.,P004003,Accessories Model 3642,Technology,Accessories,Central,Home Office,1190.28,10,0.2,141.81
+ORD000000004,2018-10-08,C0027204,Garcia E.,P001251,Pens Model 2938,Office Supplies,Pens,East,Consumer,2526.12,4,0.15,681.56
+ORD000000005,2022-07-24,C0134994,Johnson A.,P003396,Paper Model 1520,Office Supplies,Paper,Central,Consumer,1693.21,4,0.25,400.72
+ORD000000006,2019-04-12,C0131411,Rodriguez D.,P002637,Paper Model 878,Office Supplies,Paper,East,Home Office,6074.09,10,0.05,1221.02
+ORD000000007,2020-09-24,C0139149,Smith E.,P003050,Paper Model 2462,Office Supplies,Paper,East,Home Office,779.91,1,0.15,202.97
+ORD000000008,2020-03-05,C0069372,Smith D.,P001322,Tables Model 5672,Furniture,Tables,South,Consumer,2213.12,5,0.25,289.96
+ORD000000009,2018-03-15,C0150425,Smith B.,P000728,Computers Model 5713,Technology,Computers,West,Home Office,2584.94,5,0.2,313.68
+ORD000000010,2022-10-23,C0006641,Johnson A.,P004106,Pens Model 1273,Office Supplies,Pens,South,Corporate,2498.44,2,0,602.24
+ORD000000011,2021-05-26,C0174274,Garcia A.,P000295,Copiers Model 7150,Technology,Copiers,South,Consumer,991.47,1,0.3,147.63
+ORD000000012,2022-03-28,C0135129,Wilson C.,P002178,Binders Model 8185,Office Supplies,Binders,West,Corporate,1903.54,2,0,367.83
+ORD000000013,2018-11-28,C0080526,Johnson B.,P000653,Chairs Model 1614,Furniture,Chairs,Central,Consumer,1355.96,1,0.1,201.81
+ORD000000014,2020-07-29,C0131783,Brown D.,P004265,Chairs Model 5452,Furniture,Chairs,South,Corporate,2375.61,5,0.15,195.0
+ORD000000015,2019-05-24,C0131726,Garcia C.,P004405,Copiers Model 4160,Technology,Copiers,Central,Home Office,1865.92,2,0.1,328.31
+ORD000000016,2019-08-09,C0038635,Wilson B.,P003423,Accessories Model 4207,Technology,Accessories,East,Consumer,7693.7,4,0,1528.69
+ORD000000017,2019-09-14,C0043669,Williams C.,P002463,Accessories Model 3614,Technology,Accessories,South,Consumer,5040.53,5,0.05,759.46
+ORD000000018,2020-11-24,C0114239,Smith A.,P002045,Binders Model 7919,Office Supplies,Binders,Central,Home Office,1334.39,2,0.05,312.07
+ORD000000019,2019-06-20,C0089271,Williams E.,P000496,Bookcases Model 8603,Furniture,Bookcases,East,Consumer,1096.51,1,0.25,77.14
+ORD000000020,2018-08-16,C0082372,Garcia E.,P002039,Furnishings Model 8250,Furniture,Furnishings,West,Consumer,4667.47,3,0,408.26
+ORD000000021,2021-02-12,C0038330,Wilson E.,P002385,Copiers Model 8277,Technology,Copiers,West,Corporate,242.51,1,0.3,41.41
+ORD000000022,2020-03-23,C0092620,Jones E.,P003555,Labels Model 7372,Office Supplies,Labels,South,Consumer,3911.98,5,0.15,896.24
+ORD000000023,2022-03-06,C0074073,Rodriguez D.,P000615,Phones Model 6883,Technology,Phones,South,Consumer,1241.38,2,0,147.59
+ORD000000024,2021-09-20,C0127881,Brown E.,P001295,Phones Model 4256,Technology,Phones,Central,Consumer,92.55,1,0.3,17.97
+ORD000000025,2022-06-16,C0142442,Garcia D.,P002835,Chairs Model 5418,Furniture,Chairs,East,Consumer,1321.75,1,0,174.81
+ORD000000026,2022-12-26,C0180022,Wilson F.,P000703,Furnishings Model 8796,Furniture,Furnishings,South,Consumer,901.4,2,0.15,73.71
+ORD000000027,2021-01-01,C0073587,Williams E.,P003647,Furnishings Model 2870,Furniture,Furnishings,East,Consumer,1706.21,1,0,144.24
+ORD000000028,2020-04-20,C0154983,Brown D.,P001552,Bookcases Model 9386,Furniture,Bookcases,West,Corporate,1461.42,1,0,190.24
+ORD000000029,2019-06-16,C0100430,Williams C.,P004978,Tables Model 171,Furniture,Tables,Central,Corporate,2580.33,2,0.1,382.5
+ORD000000030,2019-07-10,C0182829,Johnson B.,P000758,Labels Model 4706,Office Supplies,Labels,Central,Home Office,601.1,1,0,132.71
+ORD000000031,2022-03-30,C0002506,Williams D.,P004249,Paper Model 4129,Office Supplies,Paper,Central,Home Office,2173.04,5,0,378.99
+ORD000000032,2018-01-22,C0127452,Williams F.,P003598,Pens Model 9824,Office Supplies,Pens,East,Consumer,746.47,1,0.05,189.58
+ORD000000033,2018-09-29,C0164410,Jones E.,P001561,Pens Model 2811,Office Supplies,Pens,West,Home Office,1243.28,1,0,262.16
+ORD000000034,2021-12-23,C0108099,Brown B.,P000364,Bookcases Model 9676,Furniture,Bookcases,Central,Home Office,1327.11,2,0.3,150.63
+ORD000000035,2021-02-10,C0050363,Wilson F.,P003297,Paper Model 9384,Office Supplies,Paper,South,Home Office,1135.99,2,0.1,272.47
+ORD000000036,2021-12-04,C0135479,Johnson D.,P000679,Chairs Model 222,Furniture,Chairs,East,Consumer,1634.98,1,0.15,119.82
+ORD000000037,2020-08-04,C0062066,Miller F.,P004387,Furnishings Model 8314,Furniture,Furnishings,South,Corporate,4138.77,4,0,590.61
+ORD000000038,2022-10-06,C0121163,Davis F.,P002180,Tables Model 4378,Furniture,Tables,East,Corporate,1548.18,1,0,144.96
+ORD000000039,2021-10-07,C0191405,Smith D.,P003660,Bookcases Model 8836,Furniture,Bookcases,West,Consumer,4140.81,3,0.3,508.36
+ORD000000040,2021-10-12,C0198498,Miller A.,P000125,Paper Model 4608,Office Supplies,Paper,South,Consumer,1322.76,1,0.3,324.11
+ORD000000041,2022-08-07,C0081124,Davis A.,P004669,Copiers Model 6547,Technology,Copiers,West,Home Office,1222.97,1,0.1,122.37
+ORD000000042,2018-02-05,C0033106,Rodriguez F.,P000112,Bookcases Model 2000,Furniture,Bookcases,Central,Home Office,3145.79,3,0,486.59
+ORD000000043,2021-11-30,C0069364,Jones F.,P001551,Chairs Model 181,Furniture,Chairs,East,Home Office,973.1,1,0,72.36
+ORD000000044,2019-01-09,C0005556,Miller C.,P003273,Labels Model 2041,Office Supplies,Labels,South,Consumer,486.37,2,0.05,110.51
+ORD000000045,2021-05-16,C0080049,Smith E.,P000266,Accessories Model 612,Technology,Accessories,Central,Corporate,1872.5,1,0,326.09
+ORD000000046,2022-11-18,C0119481,Jones A.,P002734,Copiers Model 9779,Technology,Copiers,South,Home Office,239.73,1,0.25,34.76
+ORD000000047,2020-04-07,C0116643,Rodriguez A.,P004142,Binders Model 149,Office Supplies,Binders,Central,Corporate,676.08,1,0.3,179.85
+ORD000000048,2022-05-23,C0155733,Brown E.,P003113,Paper Model 7475,Office Supplies,Paper,West,Corporate,1951.25,1,0,445.43
+ORD000000049,2021-12-14,C0005824,Smith F.,P002984,Binders Model 4005,Office Supplies,Binders,East,Consumer,551.36,5,0,124.53
+ORD000000050,2019-08-28,C0159196,Garcia E.,P000216,Copiers Model 1684,Technology,Copiers,West,Home Office,311.62,1,0.2,31.69
+ORD000000051,2021-09-24,C0126417,Smith F.,P003594,Pens Model 2056,Office Supplies,Pens,East,Home Office,122.65,3,0.15,23.13
+ORD000000052,2021-12-23,C0186178,Rodriguez F.,P001568,Binders Model 374,Office Supplies,Binders,South,Corporate,2830.78,2,0.05,553.68
+ORD000000053,2022-10-28,C0176023,Williams C.,P000935,Pens Model 3386,Office Supplies,Pens,South,Home Office,1094.65,1,0.2,239.44
+ORD000000054,2020-01-18,C0015079,Johnson A.,P004067,Accessories Model 2723,Technology,Accessories,West,Consumer,248.17,2,0.25,32.8
+ORD000000055,2018-10-04,C0062306,Garcia F.,P003998,Labels Model 602,Office Supplies,Labels,East,Corporate,101.93,5,0.25,22.03
+ORD000000056,2022-03-10,C0010188,Miller B.,P004689,Paper Model 6174,Office Supplies,Paper,Central,Consumer,1124.06,1,0.3,281.04
+ORD000000057,2022-07-16,C0109297,Brown C.,P000363,Paper Model 9481,Office Supplies,Paper,East,Consumer,1120.32,1,0,232.57
+ORD000000058,2018-12-31,C0064619,Johnson E.,P003061,Bookcases Model 6113,Furniture,Bookcases,Central,Home Office,3393.57,5,0.15,521.66
+ORD000000059,2020-04-29,C0015673,Rodriguez F.,P003393,Chairs Model 3633,Furniture,Chairs,South,Corporate,1293.83,2,0.1,168.83
+ORD000000060,2020-11-18,C0085022,Smith A.,P004229,Paper Model 4081,Office Supplies,Paper,Central,Corporate,1994.42,1,0,381.04
+ORD000000061,2018-06-24,C0081377,Wilson E.,P001042,Tables Model 1163,Furniture,Tables,East,Consumer,719.07,1,0.15,57.86
+ORD000000062,2021-04-05,C0139320,Williams B.,P001958,Furnishings Model 7583,Furniture,Furnishings,South,Corporate,233.31,1,0,38.59
+ORD000000063,2019-05-18,C0090777,Brown B.,P004728,Paper Model 6886,Office Supplies,Paper,South,Consumer,309.41,1,0.05,68.75
+ORD000000064,2018-05-21,C0189838,Miller E.,P002931,Copiers Model 7507,Technology,Copiers,East,Consumer,958.38,1,0,168.8
+ORD000000065,2020-06-29,C0073187,Rodriguez D.,P000961,Paper Model 4890,Office Supplies,Paper,West,Corporate,5961.19,5,0.25,1070.43
+ORD000000066,2022-08-12,C0129378,Wilson E.,P004826,Phones Model 2263,Technology,Phones,East,Corporate,1787.34,1,0.1,280.51
+ORD000000067,2022-02-07,C0189206,Garcia F.,P000391,Accessories Model 9681,Technology,Accessories,East,Home Office,3064.37,2,0,310.33
+ORD000000068,2019-11-09,C0141410,Rodriguez E.,P000792,Furnishings Model 3630,Furniture,Furnishings,West,Corporate,8998.51,5,0.05,709.72
+ORD000000069,2020-12-11,C0067473,Williams B.,P004168,Phones Model 3928,Technology,Phones,Central,Consumer,514.48,3,0,64.75
+ORD000000070,2021-10-05,C0006124,Johnson B.,P001265,Pens Model 7005,Office Supplies,Pens,West,Home Office,2971.99,2,0.25,681.24
+ORD000000071,2022-06-29,C0191428,Miller E.,P003264,Labels Model 3275,Office Supplies,Labels,West,Consumer,253.95,1,0.15,44.91
+ORD000000072,2020-11-23,C0068198,Jones F.,P001564,Phones Model 9857,Technology,Phones,Central,Home Office,1179.0,1,0.05,147.11
+ORD000000073,2019-09-10,C0179528,Johnson E.,P003519,Pens Model 9364,Office Supplies,Pens,West,Home Office,504.82,2,0.05,128.58
+ORD000000074,2020-11-18,C0069299,Wilson F.,P000172,Copiers Model 3870,Technology,Copiers,South,Corporate,889.77,1,0.15,122.22
+ORD000000075,2019-06-23,C0144665,Smith E.,P002088,Furnishings Model 2677,Furniture,Furnishings,South,Corporate,2751.85,2,0,450.4
+ORD000000076,2019-09-29,C0030271,Garcia A.,P002868,Tables Model 1762,Furniture,Tables,West,Consumer,47.9,1,0.1,3.77
+ORD000000077,2020-02-14,C0186892,Miller F.,P003148,Labels Model 2603,Office Supplies,Labels,South,Corporate,4859.49,4,0.25,1149.94
+ORD000000078,2021-04-30,C0007223,Johnson D.,P001120,Binders Model 8293,Office Supplies,Binders,Central,Home Office,1208.37,1,0.3,320.15
+ORD000000079,2021-12-29,C0053833,Williams A.,P001794,Tables Model 7111,Furniture,Tables,Central,Home Office,82.3,1,0.1,6.67
+ORD000000080,2019-12-25,C0144894,Miller C.,P001093,Accessories Model 2081,Technology,Accessories,East,Home Office,265.81,1,0.25,27.7
+ORD000000081,2021-09-22,C0142889,Miller C.,P002516,Labels Model 4641,Office Supplies,Labels,Central,Consumer,50.92,3,0,10.75
+ORD000000082,2021-08-31,C0010639,Wilson B.,P002542,Phones Model 996,Technology,Phones,East,Consumer,910.07,2,0,106.64
+ORD000000083,2018-03-13,C0146148,Brown D.,P002778,Chairs Model 998,Furniture,Chairs,West,Consumer,983.78,1,0.1,164.05
+ORD000000084,2019-10-28,C0127295,Rodriguez F.,P002843,Phones Model 9959,Technology,Phones,West,Home Office,2635.03,2,0.05,401.49
+ORD000000085,2022-05-11,C0040158,Smith A.,P003656,Bookcases Model 2659,Furniture,Bookcases,West,Consumer,1128.3,1,0.3,181.25
+ORD000000086,2020-10-25,C0090340,Miller F.,P003444,Tables Model 285,Furniture,Tables,Central,Corporate,5205.92,3,0.05,876.23
+ORD000000087,2019-04-06,C0077081,Rodriguez B.,P003759,Labels Model 2913,Office Supplies,Labels,South,Corporate,1410.55,2,0.3,300.89
+ORD000000088,2021-02-22,C0033604,Williams F.,P001788,Pens Model 1853,Office Supplies,Pens,West,Home Office,1651.16,3,0.15,365.01
+ORD000000089,2022-07-22,C0039911,Wilson D.,P004464,Labels Model 780,Office Supplies,Labels,Central,Consumer,803.12,1,0.1,194.98
+ORD000000090,2022-02-01,C0062522,Davis D.,P001648,Tables Model 9295,Furniture,Tables,Central,Consumer,325.92,1,0.1,48.95
+ORD000000091,2018-06-19,C0070977,Jones E.,P004077,Accessories Model 7513,Technology,Accessories,South,Consumer,2410.77,5,0,311.78
+ORD000000092,2021-12-07,C0043749,Smith B.,P001236,Accessories Model 6938,Technology,Accessories,South,Consumer,13453.91,10,0,2198.42
+ORD000000093,2021-08-02,C0139349,Williams C.,P003257,Tables Model 2073,Furniture,Tables,Central,Home Office,193.21,5,0.2,15.63
+ORD000000094,2019-06-08,C0083778,Johnson F.,P004532,Labels Model 8922,Office Supplies,Labels,South,Consumer,1592.38,1,0.1,315.29
+ORD000000095,2018-11-08,C0001715,Rodriguez D.,P001248,Pens Model 741,Office Supplies,Pens,East,Corporate,722.76,1,0.3,126.12
+ORD000000096,2019-05-13,C0003723,Davis C.,P004534,Labels Model 4587,Office Supplies,Labels,Central,Home Office,1371.09,1,0.05,337.16
+ORD000000097,2020-09-18,C0014949,Brown B.,P004387,Furnishings Model 8958,Furniture,Furnishings,South,Corporate,1760.96,2,0.15,213.27
+ORD000000098,2018-07-20,C0132389,Johnson F.,P004965,Binders Model 7501,Office Supplies,Binders,East,Home Office,1540.23,1,0.15,344.32
+ORD000000099,2019-11-21,C0049784,Rodriguez D.,P003535,Furnishings Model 3218,Furniture,Furnishings,South,Consumer,145.13,1,0.2,12.62
+ORD000000100,2020-07-18,C0123239,Johnson F.,P004524,Computers Model 8125,Technology,Computers,West,Corporate,1359.09,1,0,265.17
